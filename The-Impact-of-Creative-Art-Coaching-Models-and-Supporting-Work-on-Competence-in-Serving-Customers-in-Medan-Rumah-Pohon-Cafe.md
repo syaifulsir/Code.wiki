@@ -1,0 +1,3 @@
+With a significance <0.005.  The third hypothesis states: There is an Effect of Coaching Model Creative Art and Work Motivation on Competence Serving customers by 97.9% from the previous 72.%. Thus it is recommended to use the Creative Art Coaching Model and work motivation to improve the competency of serving customers in cafe employees.
+
+[http://repository.uma.ac.id/handle/123456789/11732](http://repository.uma.ac.id/handle/123456789/11732)
